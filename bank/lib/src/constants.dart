@@ -3,7 +3,7 @@ class AppConstants {
   static const String mainMenuTitle = '--- ACCOUNT MANAGEMENT ---';
   static const String menuOption1 = '1. List accounts';
   static const String menuOption2 = '2. Open an account';
-  static const String menuOption3 = '3. Show account data';
+  static const String menuOption3 = '3. Show account data'.;
   static const String menuOption4 = '4. Show balance';
   static const String menuOption5 = '5. Deposit';
   static const String menuOption6 = '6. Withdraw';
